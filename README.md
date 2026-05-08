@@ -1,53 +1,54 @@
 
-# 📋 Fullstack Project — Task & Productivity Manager
+# 📲 Compartilhê
 
-A full stack productivity management application developed as part of postgraduate studies in **Full Stack Development** and **Multiplatform App Projects**.
+A multiplatform mobile application developed as a final project for the postgraduate program in **Multiplatform Mobile App Development** at Descomplica Faculdade Digital.
 
-Built with a **Node.js REST API** on the back-end and a **React** interface on the front-end, the app allows users to manage tasks, track progress, and organize their workflow in a clean and intuitive way.
+**Compartilhê** is a sharing-focused app that connects people through collaborative experiences — built with a modern mobile-first stack and designed with an intuitive, human-centered interface.
 
 ---
 
 ## 🚀 Tech Stack
 
+**Mobile (Front-end)**
+- Flutter / Dart
+- Multiplatform (Android & iOS)
+
 **Back-end**
 - Node.js
-- Express
 - REST API
-- MongoDB / PostgreSQL
 
-**Front-end**
-- React
-- JavaScript (ES6+)
-- CSS Modules / Styled Components
+**Design**
+- Figma
+- UX/UI Design System
 
 ---
 
 ## ✨ Features
 
-- ✅ Create, edit, and delete tasks
-- ✅ Organize tasks by status (To Do, In Progress, Done)
-- ✅ RESTful API with full CRUD operations
-- ✅ Responsive interface for desktop and mobile
-- ✅ Clean and intuitive UX/UI design
+- ✅ Multiplatform mobile app (Android & iOS)
+- ✅ Clean and accessible UX/UI
+- ✅ REST API integration
+- ✅ Human-centered design approach
+- ✅ Responsive and adaptive layouts
 
 ---
 
 ## 📁 Project Structure
 
 ```
-fullstack-project/
+compartilhe/
+├── mobile/
+│   ├── lib/
+│   │   ├── screens/
+│   │   ├── widgets/
+│   │   └── main.dart
+│   └── pubspec.yaml
 ├── backend/
 │   ├── src/
 │   │   ├── controllers/
 │   │   ├── routes/
 │   │   └── models/
 │   └── server.js
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   └── App.jsx
-│   └── index.html
 └── README.md
 ```
 
@@ -56,6 +57,7 @@ fullstack-project/
 ## ⚙️ Getting Started
 
 ### Prerequisites
+- Flutter SDK 3.0+
 - Node.js v18+
 - npm or yarn
 
@@ -63,15 +65,15 @@ fullstack-project/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/fullstack-project.git
+git clone https://github.com/gabriella9692/fullstack-project.git
 
 # Install back-end dependencies
 cd backend
 npm install
 
-# Install front-end dependencies
-cd ../frontend
-npm install
+# Install mobile dependencies
+cd ../mobile
+flutter pub get
 ```
 
 ### Running the app
@@ -81,10 +83,16 @@ npm install
 cd backend
 npm run dev
 
-# Start the front-end
-cd ../frontend
-npm run dev
+# Run the Flutter app
+cd ../mobile
+flutter run
 ```
+
+---
+
+## 🎓 Academic Context
+
+This project was developed as the final pitch for the postgraduate program in **Multiplatform Mobile App Projects** at **Descomplica Faculdade Digital**.
 
 ---
 
